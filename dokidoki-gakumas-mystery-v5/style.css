@@ -211,6 +211,19 @@ body {
   gap: 0.9rem;
 }
 
+.github-link {
+  margin-top: 1rem;
+  color: #24408f;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.github-link:hover {
+  color: #ff5599;
+}
+
 .menu-btn {
   padding: 0.8rem 2rem;
   font-size: 0.96rem;
